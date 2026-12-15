@@ -1,0 +1,17 @@
+{
+  "id": "marketplace-erp-ops",
+  "name": "电商 ERP 运营助手（Marketplace ERP Ops）",
+  "version": "0.1.0",
+  "updatedAt": "2026-12-15T12:00:00.000Z",
+  "description": "电商 ERP 运营助手（库存/订单/退货/促销/报表/卖家支持）——对齐 RetailTantra 商品页功能行（草稿 v0.1）",
+  "entries": [
+    {
+      "id": "skill",
+      "title": "电商 ERP 运营助手（Marketplace ERP Ops）",
+      "file": "SKILL.md",
+      "tags": [
+        "marketplace-erp-ops"
+      ]
+    }
+  ]
+}
